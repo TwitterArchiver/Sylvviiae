@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2100560401502965760"
+      ]
+    },
+    "author_id": "1902217890738401281",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2100560404548042936",
+    "created_at": "2026-09-17T12:20:01.000Z",
+    "display_text_range": [
+      0,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-17T13:20:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2100560404548042936"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/NE3eci2rfh",
+          "end": 43,
+          "expanded_url": "https://x.com/Sylvviiae/status/2100560404548042936/photo/1",
+          "media_key": "3_2100560401502965760",
+          "start": 20,
+          "url": "https://t.co/NE3eci2rfh"
+        },
+        {
+          "display_url": "x.com/merapepharma/s…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/merapepharma/status/2100559329112027548",
+          "start": 44,
+          "url": "https://t.co/Eph1ox83C1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2100560404548042936",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2100560401502965760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2100559329112027548",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "總之小作坊下料就是猛\n目前為止0差評🤓 https://t.co/NE3eci2rfh https://t.co/Eph1ox83C1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 459,
+        "media_key": "3_2100560401502965760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSawjlDWEAAOJyk.jpg",
+        "width": 1179
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2100559306802577408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSavj2-bwAAOoC6.jpg",
+        "width": 3881
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100560401502965760"
+          ]
+        },
+        "author_id": "1902217890738401281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2100560404548042936",
+        "created_at": "2026-09-17T12:20:01.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T13:20:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100560404548042936"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NE3eci2rfh",
+              "end": 43,
+              "expanded_url": "https://x.com/Sylvviiae/status/2100560404548042936/photo/1",
+              "media_key": "3_2100560401502965760",
+              "start": 20,
+              "url": "https://t.co/NE3eci2rfh"
+            },
+            {
+              "display_url": "x.com/merapepharma/s…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/merapepharma/status/2100559329112027548",
+              "start": 44,
+              "url": "https://t.co/Eph1ox83C1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100560404548042936",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100560401502965760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100559329112027548",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "總之小作坊下料就是猛\n目前為止0差評🤓 https://t.co/NE3eci2rfh https://t.co/Eph1ox83C1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2100559306802577408"
+          ]
+        },
+        "author_id": "2077811242270588928",
+        "conversation_id": "2100559329112027548",
+        "created_at": "2026-09-17T12:15:45.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-17T13:15:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2100559329112027548"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2IWI6LAFAD",
+              "end": 41,
+              "expanded_url": "https://x.com/merapepharma/status/2100559329112027548/photo/1",
+              "media_key": "3_2100559306802577408",
+              "start": 18,
+              "url": "https://t.co/2IWI6LAFAD"
+            },
+            {
+              "display_url": "x.com/Deadsoul790/st…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/Deadsoul790/status/2100550240923267401",
+              "start": 42,
+              "url": "https://t.co/W8hANEyh7h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2100559329112027548",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2100559306802577408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2100550240923267401",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "follow此号+转帖即可参与抽奖 https://t.co/2IWI6LAFAD https://t.co/W8hANEyh7h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-19T04:38:16.000Z",
+        "description": "bilingual, bisexual, bipolar, and bpd\n有fo就回，请来找我聊天(ifb and dms open)\n该小众文艺b想走近你的世界看一看\nTrying my best to be interesting lest I be jilted.",
+        "id": "1902217890738401281",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100560404548042936",
+        "name": "Sylwia",
+        "pinned_tweet_id": "2099784608594215071",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902217890738401281/1784272936",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2023853936030216193/teTeCxB-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1089,
+          "following_count": 907,
+          "like_count": 506,
+          "listed_count": 2,
+          "media_count": 110,
+          "tweet_count": 1813
+        },
+        "url": "",
+        "username": "Sylvviiae",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T17:44:28.000Z",
+        "description": "יְיָ בחכמתא שתאסיא ארעא ואתקין שמיא בביונה:\n祂以智慧立地，以聪明定天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "merapepharma.org",
+                "end": 23,
+                "expanded_url": "http://merapepharma.org",
+                "start": 0,
+                "url": "https://t.co/c3K2McITsr"
+              }
+            ]
+          }
+        },
+        "id": "2077811242270588928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100559329112027548",
+        "name": "Merapé Pharma מְרַפֵּא פארמה",
+        "pinned_tweet_id": "2099793288563949613",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077811242270588928/1789466060",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100167726706917376/JykFajBF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 11,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 6
+        },
+        "url": "https://t.co/c3K2McITsr",
+        "username": "merapepharma",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
